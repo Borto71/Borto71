@@ -5,7 +5,7 @@
 **Embedded Systems · AI/ML · Automotive**
 
 Computer Science @ Università di Verona · ICE Lab
-Finishing my bachelor's (March 2026) → starting the master's right after.
+Finishing my bachelor's (March 2027) → starting the master's right after.
 
 [![Email](https://img.shields.io/badge/Email-mattiaborto71%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mattiaborto71@gmail.com)
 [![X](https://img.shields.io/badge/X-@borto04-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/borto04)
